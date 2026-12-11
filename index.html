@@ -3,9 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pricing Section - Studi Kasus HTML & CSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    
+    <section class="pricing-section">
+        <div class="container">
+            <!-- Section Header -->
+             <header class="pricing-header">
+                <span class="tittle-pricing">PRICING</span>
+                <h1>Simple, transparent pricing for every team</h1>
+                <p class="subtitle">Choose the plan that fits your needs. Cancle or upgrade anytime</p>
+
+                <!-- Toogle Billing -->
+                <div class="billing-toggle" role="group" aria-label="billing period">
+                    <button type="button" class="button-toggle-active">Monthly</button>
+                    <button type="button" class="button-toggle">Annually (Save 20%)</button>
+                </div>
+             </header>
+
+             <!-- 3 Card Pricing -->
+             <section class="pricing-grid">
+                <!-- Card 1 -->
+                <article class="pricing-card">
+                    <div class="top-card">
+                        <h2 class="plan-name">Stater</h2>
+                        <span class="price">$9</span>
+                        <span class="period"> /mo</span>
+                        <p class="description">For individuals and side projects.</p>
+                        <a href="#" class="button-outline">Get Started</a>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div class="bottom-card">
+                        <ul class="featured">
+                            <li><span class="check-green">✓</span> Up to 3 projects</li>
+                            <li><span class="check-green">✓</span> Basic analytics</li>
+                            <li><span class="check-green">✓</span> 2 GB storage</li>
+                            <li><span class="check-green">✓</span> Community support</li>
+                            <li><span class="check-green">✓</span> 1 user seat</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="pricing-card">
+                    <div class="top-card">
+                        <div class="plan-header">
+                            <h2 class="plan-name">Pro</h2>
+                            <span class="tagline">POPULAR</span>
+                        </div>
+                        <span class="price">$29</span>
+                        <span class="period"> /mo</span>
+                        <p class="description">For growing teams and professionals.</p>
+                        <a href="#" class="button-active">Start Free Trial</a>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div class="bottom-card">
+                        <ul class="featured">
+                            <li><span class="check-blue">✓</span> Everything in Starter, plus:</li>
+                            <li><span class="check-blue">✓</span> Unlimited projects</li>
+                            <li><span class="check-blue">✓</span> Advanced analytics & reports</li>
+                            <li><span class="check-blue">✓</span> 20 GB cloud storage</li>
+                            <li><span class="check-blue">✓</span> Priority 24/7 support</li>
+                            <li><span class="check-blue">✓</span> Up to 10 team members</li>
+                            <li><span class="check-blue">✓</span> API & cutom integrations</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="pricing-card">
+                    <div class="top-card">
+                        <h2 class="plan-name">Enterprise</h2>
+                        <span class="price">$79</span>
+                        <span class="period"> /mo</span>
+                        <p class="description">For organizations needing scale & control.</p>
+                        <a href="#" class="button-outline">Contact sales</a>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div class="bottom-card">
+                        <ul class="featured">
+                            <li><span class="check-green">✓</span> Everything in Pro, plus:</li>
+                            <li><span class="check-green">✓</span> Unlimited team members</li>
+                            <li><span class="check-green">✓</span> 100 GB storage</li>
+                            <li><span class="check-green">✓</span> Dedicated account manager</li>
+                            <li><span class="check-green">✓</span> Custom SLA & onboarding</li>
+                            <li><span class="check-green">✓</span> SSO & advanced security</li>
+                            <li><span class="check-green">✓</span> Custom contracts</li>
+                        </ul>
+                    </div>
+                </article>
+             </section>
+        </div>
+    </section>
 </body>
 </html>

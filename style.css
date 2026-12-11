@@ -1,0 +1,264 @@
+/* 1. Reset & Design Tokens (Mirip Variables di Figma) */
+:root {
+  --bg-page: #eef3ff;
+  --bg-card: #ffffff;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --primary-blue: #2563eb;
+  --primary-blue-hover: #1d4ed8;
+  --accent-green: #16a34a;
+  --border-light: #e5e7eb;
+  --radius-card: 16px;
+  --radius-btn: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 2. Layout Container */
+.pricing-section {
+    padding: 62px 20px;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* 3. Pricing Header */
+.pricing-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 32px;
+}
+
+/* 4. Tittle Pricing */
+.tittle-pricing {
+    color: var(--primary-blue);
+    font-weight: 600;
+    font-size: 0.8em;
+    border: 1px solid #b3c7ff;
+    border-radius: 999px;
+    padding: 4px 12px;
+    letter-spacing: 0.08px;
+    display: inline-block;
+    background-color: #eff6ff;
+    margin-bottom: 12px;
+}
+
+.pricing-header h1 {
+    font-size: 2rem;
+    letter-spacing: -0.05em;
+    font-weight: 700;
+    margin-bottom: 1px;
+}
+
+.subtitle {
+    font-weight: 400;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 32px;
+}
+
+/* 5. Toggle Billing */
+.billing-toggle {
+    display: inline-flex;
+    background-color: #dde7ff;
+    padding: 4px 6px;
+    border-radius: 999px;
+    gap: 8px;
+}
+
+.button-toggle-active {
+    border: none;
+    background-color: white;
+    padding: 6px 12px;
+    border-radius: 999px;
+    box-shadow: 0 1px 1px #6e7a9830;
+    cursor: pointer;
+    font-family: inherit;
+    color: var(--text-primary);
+    font-weight: 500;
+    font-size: 0.8rem;
+}
+
+.button-toggle {
+    border: none;
+    background: transparent;
+    font-weight: 500;
+    padding: 6px 12px;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+/* 6. Pricing Grid */
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    background-color: var(--bg-card);
+    border-radius: var(--radius-card);
+    border: 1px solid var(--border-light);
+    padding: 32px 24px;
+    min-width: 320px;
+    flex-direction: column;
+    display: flex;
+}
+
+.plan-name {
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+}
+
+.plan-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tagline {
+    background-color: var(--primary-blue);
+    color: var(--bg-card);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.price {
+    color: var(--text-primary);
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+.period {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.description {
+    color: var(--text-secondary);
+    font-weight: 400;
+    font-size: 0.8rem;
+    margin-bottom: 1.2rem;
+}
+
+.button-outline {
+    display: block;
+    text-decoration: none;
+    color: var(--text-primary);
+    text-align: center;
+    width: 100%;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-btn);
+    padding: 4px;
+    font-size: 0.8rem;
+    font-weight: 200;
+    margin-bottom: 1rem;
+}
+
+.button-active {
+    display: block;
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    width: 100%;
+    background-color: var(--primary-blue);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-btn);
+    padding: 4px;
+    font-size: 0.8rem;
+    font-weight: 200;
+    margin-bottom: 1rem;
+}
+
+.button-outline:hover {
+    background-color: var(--primary-blue);
+    color: white;
+    box-shadow: 0 2px 1px #6e7a9830;
+}
+
+.button-active:hover {
+    background-color: var(--primary-blue-hover);
+    box-shadow: 0 2px 1px #6e7a9830;
+}
+
+.divider {
+    border: 0.6px solid var(--border-light);
+    margin-bottom: 1rem;
+}
+
+.featured li {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    margin: 8px;
+    font-weight: 200;
+}
+
+.check-green {
+    margin-left: -8px;
+    margin-right: 8px;
+    border: 2px solid var(--accent-green);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: .7rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-green);
+    font-weight: 600;
+    padding: 8px 8px;
+}
+
+.check-blue {
+    margin-left: -8px;
+    margin-right: 8px;
+    border: 2px solid var(--primary-blue);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: .7rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-blue);
+    font-weight: 600;
+    padding: 8px 8px;
+}
+
+@media (max-width: 900px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 440px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 700px) {
+    .pricing-header h1 {
+        line-height: 2rem;
+    }
+}
